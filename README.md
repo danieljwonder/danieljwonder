@@ -22,6 +22,7 @@ I build open-source tools that help people own their content, infrastructure and
 
 - **[nak bunker for Umbrel](https://github.com/danieljwonder/nak-bunker-umbrel)**: A self-hosted Nostr remote signer (NIP-46) for Umbrel. Packages [nak](https://github.com/fiatjaf/nak) unmodified, with web unlock and encrypted DM reminders when it's locked. Install from the [Nostroid app store for Umbrel](https://github.com/danieljwonder/nostroid-umbrel-apps). MIT.
 - **[Wonder Note](https://github.com/danieljwonder/wonder-note)**: Turn a Seeed reTerminal Sticky into a Home Assistant kitchen panel with a shopping list, lights, timers and push-to-talk voice. MIT.
+- **[Wonder Dashboard for TRMNL](https://github.com/danieljwonder/wonder-dashboard-trmnl)**: School runs, dinner, calendar events, collection days and weather on one e-paper screen. MIT.
 
 ## Everyday tools
 
